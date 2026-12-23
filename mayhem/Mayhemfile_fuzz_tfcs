@@ -1,0 +1,9 @@
+project: savantenvs/thcrap
+target: fuzz_tfcs
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_tfcs/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tfcs
+    libfuzzer: true
+    timeout: 5

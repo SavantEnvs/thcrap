@@ -1,0 +1,1 @@
+{"codecaves": {"cc1": {"code": "90 90", "expected": "0x10 + 3", "addr": "Rx1234"}}, "binhacks": {"h": {"addr": "0x10", "expected": "00", "code": "ff"}}}

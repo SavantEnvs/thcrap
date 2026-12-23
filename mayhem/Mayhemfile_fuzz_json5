@@ -1,0 +1,9 @@
+project: savantenvs/thcrap
+target: fuzz_json5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_json5/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_json5
+    libfuzzer: true
+    timeout: 5
